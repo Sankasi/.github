@@ -8,5 +8,5 @@ Sankasi OS is a Linux-based desktop with its own compositor, shell and core apps
 
 **Status:** early development. It installs and runs on real laptops, but it is not ready for daily use yet. The source code and the first public builds are being prepared.
 
-- Website: https://sankasi.pages.dev (coming soon)
+- Website: https://sankasi.com
 - Licence: Apache-2.0 for the code. "Sankasi" and the Sankasi logo are trademarks and are not covered by the code licence.
